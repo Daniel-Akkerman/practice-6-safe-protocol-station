@@ -1,0 +1,6 @@
+/build*/
+/.qmake/
+*.pro.user*
+Makefile*
+.qmake.stash
+*.exe
