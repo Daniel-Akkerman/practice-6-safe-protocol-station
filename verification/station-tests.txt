@@ -1,0 +1,12 @@
+********* Start testing of StationTests *********
+Config: Using QtTest library 6.12.0, Qt 6.12.0 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 15.1.0), windows 11
+PASS   : StationTests::initTestCase()
+PASS   : StationTests::framing()
+PASS   : StationTests::flightTransitions()
+PASS   : StationTests::validation()
+PASS   : StationTests::retryCorrelation()
+QWARN  : StationTests::udpScenarios() This plugin does not support propagateSizeHints()
+PASS   : StationTests::udpScenarios()
+PASS   : StationTests::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 18962ms
+********* Finished testing of StationTests *********
